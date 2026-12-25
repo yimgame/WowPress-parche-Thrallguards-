@@ -1,8 +1,8 @@
 # WowPress (parche Thrallguards)
 
-Versión corregida de **WowPress**, el plugin de WordPress que agrega los globitos de [Wowhead](https://www.wowhead.com) a los ítems de World of Warcraft.
+Continuación de **WowPress**, el plugin de WordPress creado por **Matt «The Yeti» Burnett** (Yeti Cave Studio) que agrega los globitos de [Wowhead](https://www.wowhead.com) a los ítems de World of Warcraft.
 
-El plugin original (1.0.0) tiene una vulnerabilidad publicada, los sitios de su autor ya no existen y no hay una versión oficial corregida. Este repositorio la arregla.
+El plugin quedó en la versión 1.0.0, con una vulnerabilidad publicada y sin corrección oficial, y los sitios de su autor (theyeticave.net y yeticavestudio.com) ya no están en línea. Este repositorio lo retoma desde ahí: conserva su trabajo y lo mantiene seguro.
 
 ## Qué corrige
 
@@ -18,7 +18,7 @@ En la 1.0.1:
 - El archivo no se puede abrir directo desde el navegador.
 - `Update URI: false`, para que una actualización automática no pise el parche.
 
-El primer commit es el original sin tocar, así que el cambio completo se ve en el [historial](../../commits/main).
+El primer commit es el original sin tocar: acá se ve [todo lo que cambió](../../compare/2bc4327...main).
 
 ## Instalación
 
@@ -39,6 +39,7 @@ Los enlaces comunes a Wowhead dentro de una nota también muestran el globito.
 
 ## Créditos y licencia
 
-Plugin original de **Matt «The Yeti» Burnett** ([WordPress.org](https://wordpress.org/plugins/wowpress/)). Parche de Thrallguards, 2026-12-25. No es una versión oficial del autor.
+- **Autor original:** Matt «The Yeti» Burnett — [WowPress 1.0.0 en WordPress.org](https://wordpress.org/plugins/wowpress/). La idea y casi todo el código son suyos.
+- **Continuación:** Thrallguards, desde la 1.0.1 (2026-12-25). No es una versión oficial del autor ni está avalada por él. Si Matt quiere retomarlo o sugerir algo, es bienvenido: puede abrir un issue.
 
 Licencia [GPLv2](LICENSE), la misma del original. Se ofrece sin garantía.

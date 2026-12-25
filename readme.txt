@@ -10,6 +10,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Add tooltips from \"WoWHead\" (http://www.wowhead.com/)
 
 == Description ==
+Continuation of WowPress 1.0.0 by Matt 'The Yeti' Burnett (TheYeti), whose sites are no longer online.
 Adds Wowhead (http://www.wowhead.com) powered tooltips to your WordPress posts & pages using both shortcode and long links.
 
 == Installation ==

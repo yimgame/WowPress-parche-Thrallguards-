@@ -2,7 +2,7 @@
 /*
 Plugin Name: WowPress (parche Thrallguards)
 Plugin URI: https://github.com/yimgame/WowPress-parche-Thrallguards-
-Description: Adds WordPress shortcode and href links to World of Warcraft items from Wowhead. 1.0.1 = parche local de seguridad (XSS por los atributos del shortcode).
+Description: Adds WordPress shortcode and href links to World of Warcraft items from Wowhead. Continuación de WowPress, de Matt 'The Yeti' Burnett, con la vulnerabilidad CVE-2026-5508 corregida.
 Author: Matt 'The Yeti' Burnett
 Author URI: https://wordpress.org/plugins/wowpress/
 Version: 1.0.1
