@@ -1,15 +1,20 @@
 <?php
 /*
-Plugin Name: WowPress
-Plugin URI: http://theyeticave.net
-Description: Adds WordPress shortcode and href links to World of Warcraft items from Wowhead
+Plugin Name: WowPress (parche Thrallguards)
+Plugin URI: https://github.com/yimgame/WowPress-parche-Thrallguards-
+Description: Adds WordPress shortcode and href links to World of Warcraft items from Wowhead. 1.0.1 = parche local de seguridad (XSS por los atributos del shortcode).
 Author: Matt 'The Yeti' Burnett
-Author URI: http://www.yeticavestudio.com
-Version: 1.0.0
+Author URI: https://wordpress.org/plugins/wowpress/
+Version: 1.0.1
+Update URI: false
 */
 
+if (!defined('ABSPATH')) {
+    exit;
+}
+
 function wowpress_header() {
-    wp_enqueue_script('power', '//static.wowhead.com/widgets/power.js');
+    wp_enqueue_script('power', 'https://static.wowhead.com/widgets/power.js');
     wp_enqueue_script('wowpress', plugins_url('wowpress.js', __FILE__));
 }
 
@@ -18,9 +23,10 @@ function wowpress_shortcode($atts) {
         'id' => '19019',
         'extra' => '',
     ), $atts);
-    if (isset($a['extra']))
-        return '<a class="wowpress" href="http://www.wowhead.com/item=' . $a['id'] . '" rel="' . $a['extra'] . '" style="text-decoration: none;">item</a>';
-    return '<a class="wowpress" href="http://www.wowhead.com/item=' . $a['id'] . '" style="text-decoration: none;">item</a>';
+    // 2026-12-25: los atributos iban sin limpiar adentro del HTML (XSS almacenado). El id es siempre un número y extra se escapa.
+    $id = absint($a['id']) ?: 19019;
+    $rel = $a['extra'] !== '' ? ' rel="' . esc_attr($a['extra']) . '"' : '';
+    return '<a class="wowpress" href="' . esc_url('https://www.wowhead.com/item=' . $id) . '"' . $rel . ' style="text-decoration: none;">item</a>';
 }
 
 function wowpress_add_stylesheet() {

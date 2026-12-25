@@ -1,9 +1,9 @@
-=== WowPress ===
+=== WowPress (parche Thrallguards) ===
 Contributors: TheYeti
 Tags: wowhead, tooltips, item link, wow, shortcode, plugin, world of warcraft
 Requires at least: 4.3.1
 Tested up to: 4.3.1
-Stable tag: trunk
+Stable tag: 1.0.1
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -17,4 +17,5 @@ Adds Wowhead (http://www.wowhead.com) powered tooltips to your WordPress posts &
 2. Activate the plugin through the \'Plugins\' menu in WordPress
 
 == Changelog ==
+1.0.1 (2026-12-25) Parche de seguridad: CVE-2026-5508, XSS almacenado por los atributos del shortcode. Enlaces a Wowhead por https.
 1.0.0 Initial plugin release
