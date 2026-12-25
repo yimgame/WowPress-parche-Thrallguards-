@@ -40,6 +40,6 @@ Los enlaces comunes a Wowhead dentro de una nota también muestran el globito.
 ## Créditos y licencia
 
 - **Autor original:** Matt «The Yeti» Burnett — [WowPress 1.0.0 en WordPress.org](https://wordpress.org/plugins/wowpress/). La idea y casi todo el código son suyos.
-- **Continuación:** Thrallguards, desde la 1.0.1 (2026-12-25). No es una versión oficial del autor ni está avalada por él. Si Matt quiere retomarlo o sugerir algo, es bienvenido: puede abrir un issue.
+- **Continuación:** Thrallguards ([yimgame](https://github.com/yimgame)), desde la 1.0.1 (2026-12-25). Parche escrito con [Claude Code](https://claude.com/claude-code). No es una versión oficial del autor ni está avalada por él. Si Matt quiere retomarlo o sugerir algo, es bienvenido: puede abrir un issue.
 
 Licencia [GPLv2](LICENSE), la misma del original. Se ofrece sin garantía.
